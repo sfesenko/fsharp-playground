@@ -8,6 +8,7 @@ dotnet publish \
   -c Release \
   -r linux-x64 \
   --self-contained \
+  -p:PublishTrimmed=true \
   -p:PublishAot=true \
   -o ./publish
 
